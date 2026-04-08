@@ -11,41 +11,41 @@ Applying to jobs today is not just repetitive — it's also unreliable and risky
 
 Most candidates:
 
-⏱️ Spend hours searching across platforms like LinkedIn and Naukri
-📄 Manually read repetitive job descriptions
-❌ Apply without knowing actual relevance
-✍️ Struggle to personalize applications
+- ⏱️ Spend hours searching across platforms like LinkedIn and Naukri
+- 📄 Manually read repetitive job descriptions
+- ❌ Apply without knowing actual relevance
+- ✍️ Struggle to personalize applications
 
 ⚠️ Major Issue: Fake & Low-Quality Listings
 
-## Many job platforms are flooded with:
+### Many job platforms are flooded with:
 
-Sales-driven companies posing as tech/job roles
-Listings that collect user data without real hiring intent
-Recruiters promoting paid courses or training programs instead of jobs
+- Sales-driven companies posing as tech/job roles
+- Listings that collect user data without real hiring intent
+-  Recruiters promoting paid courses or training programs instead of jobs
 
-## This leads to:
+### This leads to:
 
-Wasted time
-Data misuse risks
-Poor job search experience
+- Wasted time
+- Data misuse risks
+- Poor job search experience
 ## 💡 Solution
 
 This system takes a trust-first, automation-driven approach.
 
 Instead of relying on third-party job platforms, it:
 
-✅ Directly scrapes job listings from official company websites
-🧠 Uses AI to analyze and validate job relevance
-🎯 Filters out low-quality or misleading listings
-⚡ Automates the job discovery and application process
-🚀 Key Advantage
+- ✅ Directly scrapes job listings from official company websites
+- 🧠 Uses AI to analyze and validate job relevance
+- 🎯 Filters out low-quality or misleading listings
+- ⚡ Automates the job discovery and application process
+- 🚀 Key Advantage
 
 🛡️ No middlemen. No fake listings. Only verified opportunities.
 
-Eliminates platform noise
-Reduces exposure to scams
-Ensures higher-quality, authentic job listings
+Eliminates platform noise,
+Reduces exposure to scams,
+Ensures higher-quality, authentic job listings,
 🔥 Why This Matters
 
 Unlike traditional job automation tools, this system focuses on:
@@ -72,7 +72,7 @@ Extract → Analyze → Match → Generate → Assist → Optimize ✅
 
 ---
 
-## ⚙️ Core Pipeline
+### ⚙️ Core Pipeline
 
 ```
 Job Sources → Scraper → Regex Cleaner → AI Extractor → Embedding Engine → Semantic Matcher → Response Generator → Output
@@ -172,6 +172,7 @@ Delivered personalized and prioritized job recommendations
 ---
 ## 🏗️ Architecture
 ---
+```
 User Query (Skills / Role / Preferences)
         │
         ▼
@@ -228,12 +229,12 @@ User Query (Skills / Role / Preferences)
 │ Final Output               │
 │ Jobs + Match % + Summary   │
 └────────────────────────────┘
-
+```
 ---
-
 ## 📁 Project Structure
 ---
 
+```
 job-searching/
 |-- ai/
 |   |-- process_ai.py
@@ -270,16 +271,15 @@ job-searching/
 |-- .env
 |-- .env.example
 |-- test_cleaner.py
+```
+---
 
 
---- 
-
-
-# 🚀  PROJECT SETUP GUIDE
+## 🚀  PROJECT SETUP GUIDE
 
 ---
 
-## 🧱 1. Clone & Setup
+### 🧱 1. Clone & Setup
 
 ```bash
 git clone https://github.com/your-username/job-automation-ai
@@ -374,12 +374,12 @@ This project demonstrates:
 
 ---
 
+## Author
 
-
-## Nihal Singh
+** Nihal Singh**
 B.Tech CSE (AI/ML) | Builder | Startup Enthusiast
-Email - nihalsingh2208@gmail.com
-[LinkedIn](https://www.linkedin.com/in/nihal-singh-b29687237/)
+- Email - nihalsingh2208@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/nihal-singh-b29687237/)
 
 ---
 
