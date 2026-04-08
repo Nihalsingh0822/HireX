@@ -377,7 +377,7 @@ This project demonstrates:
 ## Author
 
 ** Nihal Singh**
-B.Tech CSE (AI/ML) | Builder | Startup Enthusiast
+- B.Tech CSE (AI/ML) | Backend developer | Startup Enthusiast
 - Email - nihalsingh2208@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/nihal-singh-b29687237/)
 
