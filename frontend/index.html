@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireX - Your AI Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">HireX</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-section="home">Discover</a>
+                <a href="#" class="nav-link" data-section="jobs">Jobs</a>
+                <a href="#" class="nav-link" data-section="saved">Saved</a>
+                <a href="#" class="nav-link" data-section="profile">Profile</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Find Your Next Opportunity</h1>
+                <p class="hero-subtitle">AI-powered job recommendations tailored just for you</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Search jobs, companies, or roles..."
+                        autocomplete="off"
+                    >
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="search-filters">
+                    <select id="locationFilter" class="filter-select">
+                        <option value="">All Locations</option>
+                        <option value="Remote">Remote</option>
+                        <option value="New York">New York</option>
+                        <option value="San Francisco">San Francisco</option>
+                    </select>
+                    <select id="typeFilter" class="filter-select">
+                        <option value="">All Types</option>
+                        <option value="Full-time">Full-time</option>
+                        <option value="Part-time">Part-time</option>
+                        <option value="Contract">Contract</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Jobs Section -->
+        <section class="jobs-section" id="jobs">
+            <div class="section-header">
+                <h2>Latest Opportunities</h2>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid">⊞</button>
+                    <button class="view-btn" data-view="list">≡</button>
+                </div>
+            </div>
+
+            <div class="jobs-grid" id="jobsContainer">
+                <!-- Jobs will be loaded here -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Loading amazing opportunities...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Recommendations -->
+        <section class="recommendations-section">
+            <div class="section-header">
+                <h2>Recommended For You</h2>
+                <span class="ai-badge">✨ AI Curated</span>
+            </div>
+            <div class="recommendations-grid" id="recommendationsContainer">
+                <!-- Recommendations will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <span class="stat-number" id="totalJobs">0</span>
+                <p class="stat-label">Active Jobs</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="companiesCount">0</span>
+                <p class="stat-label">Companies</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">24h</span>
+                <p class="stat-label">New Jobs</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">94%</span>
+                <p class="stat-label">Match Rate</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Job Detail Modal -->
+    <div class="modal" id="jobModal">
+        <div class="modal-content">
+            <button class="modal-close">×</button>
+            <div class="modal-header">
+                <div class="modal-company-info">
+                    <h2 id="modalJobTitle" class="modal-title"></h2>
+                    <p id="modalCompanyName" class="modal-company"></p>
+                </div>
+                <button class="save-btn" id="saveJobBtn">💜 Save</button>
+            </div>
+            
+            <div class="modal-tags" id="modalTags"></div>
+            
+            <div class="modal-details">
+                <div class="detail-item">
+                    <span class="detail-label">📍 Location</span>
+                    <p id="modalLocation"></p>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">💰 Salary Range</span>
+                    <p id="modalSalary">Not specified</p>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">📅 Posted</span>
+                    <p id="modalPosted"></p>
+                </div>
+            </div>
+
+            <div class="modal-description">
+                <h3>About this role</h3>
+                <div id="modalDescription" class="description-content"></div>
+            </div>
+
+            <div class="modal-actions">
+                <a id="applyLink" href="#" target="_blank" class="apply-btn">Apply Now</a>
+                <button class="share-btn" id="shareBtn">Share</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Saved Jobs Section -->
+    <section class="saved-section" id="saved" style="display: none;">
+        <div class="section-header">
+            <h2>Saved Jobs</h2>
+            <p class="saved-count">(<span id="savedCount">0</span> saved)</p>
+        </div>
+        <div class="jobs-grid" id="savedJobsContainer">
+            <div class="empty-state">
+                <p>No saved jobs yet</p>
+                <p class="empty-subtitle">Start saving jobs you love!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About HireX</h4>
+                <p>AI-powered job portal connecting talents with opportunities</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#" class="footer-link">Browse Jobs</a>
+                <a href="#" class="footer-link">Companies</a>
+                <a href="#" class="footer-link">About</a>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 HireX. Built with ✨ for the future workforce.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
